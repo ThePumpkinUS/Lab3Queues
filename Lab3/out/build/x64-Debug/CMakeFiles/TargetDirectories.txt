@@ -1,3 +1,0 @@
-C:/Users/S25380020/Desktop/Lab3/out/build/x64-Debug/CMakeFiles/MyLab3.dir
-C:/Users/S25380020/Desktop/Lab3/out/build/x64-Debug/CMakeFiles/edit_cache.dir
-C:/Users/S25380020/Desktop/Lab3/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
